@@ -1,4 +1,4 @@
-Licensor: Lime Technologies
+Licensor: Lime Industries
 Copyright holder and owner: LimeGeeg
 Contract creation date: 27/01/2022
 
