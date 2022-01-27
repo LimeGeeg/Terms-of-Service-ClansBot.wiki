@@ -1,0 +1,17 @@
+Licensor: Lime Technologies
+Copyright holder and owner: LimeGeeg
+Contract creation date: 27/01/2022
+
+By using our products, you agree to all of the following rules and requirements, such as:
+
+THE FOLLOWING ACTIONS ARE PROHIBITED
+
+- Hacking attempts and dudos attacks on our products are strictly prohibited.
+- Using ClansBot for other purposes. 
+- Excessive use of commands to contact bot support will be punished by blocking the game account. 
+- Pass off a bot as your own and try to ruin your reputation.
+- Spoiling the economy of game modes
+
+
+All your data that you can provide in our products is encrypted and will not be transferred to third parties.
+All gameplay that you collect while using ClansBot is history using your personal contention ID.
