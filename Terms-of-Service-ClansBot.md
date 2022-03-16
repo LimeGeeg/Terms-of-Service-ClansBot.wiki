@@ -12,6 +12,8 @@ THE FOLLOWING ACTIONS ARE PROHIBITED
 - Pass off a bot as your own and try to ruin your reputation.
 - Spoiling the economy of game modes
 
+Our bot stores the following information about you:
+- Your discord nickname, your id. We also store data about the id of the server on which you are staying. All data is updated every 30 days
 
 All your data that you can provide in our products is encrypted and will not be transferred to third parties.
 All gameplay that you collect while using ClansBot is history using your personal contention ID.
