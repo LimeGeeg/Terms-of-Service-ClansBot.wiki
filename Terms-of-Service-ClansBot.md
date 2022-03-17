@@ -19,3 +19,5 @@ All your data that you can provide in our products is encrypted and will not be 
 All gameplay that you collect while using ClansBot is history using your personal contention ID.
 
 In the event of violating the rules and ignoring the warnings, your account will be blocked from using clansbot for a time that, according to the developers, seems most appropriate
+
+Сlansbot can notify and send in private messages information about its own updates, report violations, report responses from developers. Also, a private message with the bot will be used to interact with some bot modes.
