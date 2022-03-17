@@ -17,3 +17,5 @@ Our bot stores the following information about you:
 
 All your data that you can provide in our products is encrypted and will not be transferred to third parties.
 All gameplay that you collect while using ClansBot is history using your personal contention ID.
+
+In the event of violating the rules and ignoring the warnings, your account will be blocked from using clansbot for a time that, according to the developers, seems most appropriate
