@@ -21,3 +21,6 @@ All gameplay that you collect while using ClansBot is history using your persona
 In the event of violating the rules and ignoring the warnings, your account will be blocked from using clansbot for a time that, according to the developers, seems most appropriate
 
 Сlansbot can notify and send in private messages information about its own updates, report violations, report responses from developers. Also, a private message with the bot will be used to interact with some bot modes.
+
+ClansBot checks users message content ONLY while using it
+Each user can refuse to check the content of messages, but in this case, he loses the ability to interact with the bot.
