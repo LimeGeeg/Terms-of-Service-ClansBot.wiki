@@ -24,3 +24,5 @@ In the event of violating the rules and ignoring the warnings, your account will
 
 ClansBot checks users message content ONLY while using it
 Each user can refuse to check the content of messages, but in this case, he loses the ability to interact with the bot.
+
+In case of additional questions, you can contact the official LimeTeam support discord server at the this link: https://discord.gg/57kFhtrA2C 
