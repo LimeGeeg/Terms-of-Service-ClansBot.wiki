@@ -1,7 +1,7 @@
-Licensor: Lime Industries
+Licensor: LimeTeam®
 Copyright holder and owner: LimeGeeg
 Contract creation date: 27/01/2022
-Last update: 23/04/2022
+Last update: 01/08/2022
 
 By using our products, you agree to all of the following rules and requirements, such as:
 
