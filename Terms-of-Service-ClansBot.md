@@ -1,7 +1,7 @@
 Licensor: LimeTeam®
 Copyright holder and owner: LimeGeeg
 Contract creation date: 27/01/2022
-Last update: 01/08/2022
+Last update: 06/30/2023
 
 By using our products, you agree to all of the following rules and requirements, such as:
 
@@ -24,9 +24,12 @@ All gameplay that you collect while using ClansBot is history using your persona
 
 In the event of violating the rules and ignoring the warnings, your account will be blocked from using clansbot for a time that, according to the developers, seems most appropriate
 
-Сlansbot can notify and send in private messages information about its own updates, report violations, report responses from developers. Also, a private message with the bot will be used to interact with some bot modes.
+Сlans can notify and send in private messages information about its own updates, report violations, report responses from developers. Also, a private message with the bot will be used to interact with some bot modes.
 
-ClansBot checks users message content ONLY while using it
+Clans checks users message content ONLY while using it
 Each user can refuse to check the content of messages, but in this case, he loses the ability to interact with the bot.
 
-In case of additional questions, you can contact the official LimeTeam support discord server at the this link: https://discord.com/invite/n6sXTWmjwa
+You can request a refund of your currency for activating a premium plan within the next 3 days after its purchase, 
+otherwise the plan is non-refundable.
+
+In case of additional questions, you can contact the official LimeTeam support discord server at the this link: https://discord.gg/nuyq25VnaQ
