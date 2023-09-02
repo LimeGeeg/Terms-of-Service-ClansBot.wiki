@@ -1,7 +1,7 @@
 Licensor: LimeTeam®
 Copyright holder and owner: LimeGeeg
 Contract creation date: 27/01/2022
-Last update: 06/30/2023
+Last update: 09/02/2023
 
 By using our products, you agree to all of the following rules and requirements, such as:
 
@@ -29,7 +29,7 @@ In the event of violating the rules and ignoring the warnings, your account will
 Clans checks users message content ONLY while using it
 Each user can refuse to check the content of messages, but in this case, he loses the ability to interact with the bot.
 
-You can request a refund of your currency for activating a premium plan within the next 3 days after its purchase, 
+You can request a refund of your currency for activating a premium plan within the next 24 hours after its purchase, 
 otherwise the plan is non-refundable.
 
 In case of additional questions, you can contact the official LimeTeam support discord server at the this link: https://discord.gg/nuyq25VnaQ
